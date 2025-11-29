@@ -1,0 +1,1325 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+
+        <meta name="description" content="">
+        <meta name="author" content="">
+
+        <title>SIGMA - Sistema de Gestão de Monitoria Acadêmica </title>
+
+        <!-- CSS FILES -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+        <link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@100;300;400;600;700&display=swap" rel="stylesheet">
+
+        <link href="css/bootstrap.min.css" rel="stylesheet">
+
+        <link href="css/bootstrap-icons.css" rel="stylesheet">
+
+        <link href="css/owl.carousel.min.css" rel="stylesheet">
+
+        <link href="css/owl.theme.default.min.css" rel="stylesheet">
+
+        <link href="css/tooplate-gotto-job.css" rel="stylesheet">
+        
+<!--
+
+Tooplate 2134 Gotto Job
+
+https://www.tooplate.com/view/2134-gotto-job
+
+Bootstrap 5 HTML CSS Template
+
+-->
+    </head>
+    
+    <body id="top">
+
+        <nav class="navbar navbar-expand-lg">
+            <div class="container">
+                <a class="navbar-brand d-flex align-items-center" href="index.html">
+                    <img src="images/logo.png" class="img-fluid logo-image">
+
+                    <div class="d-flex flex-column">
+                        <strong class="logo-text">SIGMA</strong>
+                        <small class="logo-slogan">Sistema de Gestão de Monitoria Acadêmica</small>
+                    </div>
+                </a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav align-items-center ms-lg-5">
+                        <li class="nav-item">
+                            <a class="nav-link active" href="index.html">Homepage</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="about.html">Sobre o SIGMA</a>
+                        </li>
+
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="navbarLightDropdownMenuLink" role="button" data-bs-toggle="dropdown" aria-expanded="false">Paginas</a>
+
+                            <ul class="dropdown-menu dropdown-menu-light" aria-labelledby="navbarLightDropdownMenuLink">
+                                <li><a class="dropdown-item" href="job-listings.html">Lista de Monitorias</a></li>
+
+                                <li><a class="dropdown-item" href="job-details.html">Detalhes da Monitoria</a></li>
+                            </ul>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="contact.html">Contato</a>
+                        </li>
+
+                        <li class="nav-item ms-lg-auto">
+                            <a class="nav-link" href="#">Cadastro</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link custom-btn btn" href="#">Login</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <main>
+
+            <section class="hero-section d-flex justify-content-center align-items-center">
+                <div class="section-overlay"></div>
+
+                <div class="container">
+                    <div class="row">
+
+                        <div class="col-lg-6 col-12 mb-5 mb-lg-0">
+                            <div class="hero-section-text mt-5">
+                                <h6 class="text-white">Precisa de apoio em alguma disciplina? Encontre monitores e monitorias qualificadas.</h6>
+
+                                                <h1 class="hero-title text-white mt-4 mb-4">SIGMA — Sistema de Gestão de Monitoria Acadêmica</h1>
+
+                                <a href="#categories-section" class="custom-btn custom-border-btn btn">Ver Categorias</a>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-6 col-12">
+                            <form class="custom-form hero-form" action="#" method="get" role="form">
+                                <h3 class="text-white mb-3">Busque monitorias por disciplina, docente ou modalidade</h3>
+
+                                <div class="row">
+                                    <div class="col-lg-6 col-md-6 col-12">
+                                        <div class="input-group">
+                                            <span class="input-group-text" id="basic-addon1"><i class="bi-person custom-icon"></i></span>
+
+                                            <input type="text" name="job-title" id="job-title" class="form-control" placeholder="Disciplina / Título" required>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-lg-6 col-md-6 col-12">
+                                        <div class="input-group">
+                                            <span class="input-group-text" id="basic-addon2"><i class="bi-geo-alt custom-icon"></i></span>
+
+                                            <input type="text" name="job-location" id="job-location" class="form-control" placeholder="Local (campus / sala)" required>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-lg-12 col-12">
+                                        <button type="submit" class="form-control">
+                                            Buscar monitorias
+                                        </button>
+                                    </div>
+
+                                    <div class="col-12">
+                                        <div class="d-flex flex-wrap align-items-center mt-4 mt-lg-0">
+                                            <span class="text-white mb-lg-0 mb-md-0 me-2">Popular keywords:</span>
+
+                                            <div>
+                                                <a href="job-listings.html" class="badge">Algoritmos</a>
+
+                                                <a href="job-listings.html" class="badge">Cálculo</a>
+
+                                                <a href="job-listings.html" class="badge">Apoio Pedagógico</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+
+                    </div>
+                </div>
+            </section>
+
+
+            <section class="categories-section section-padding" id="categories-section">
+                <div class="container">
+                    <div class="row justify-content-center align-items-center">
+
+                        <div class="col-lg-12 col-12 text-center">
+                            <h2 class="mb-5">Buscar por <span>Categorias</span></h2>
+                        </div>
+
+                        <div class="col-lg-2 col-md-4 col-6">
+                            <div class="categories-block">
+                                <a href="#" class="d-flex flex-column justify-content-center align-items-center h-100">
+                                    <i class="categories-icon bi-window"></i>
+                                
+                                    <small class="categories-block-title">Matemática</small>
+
+                                    <div class="categories-block-number d-flex flex-column justify-content-center align-items-center">
+                                        <span class="categories-block-number-text">320</span>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-2 col-md-4 col-6">
+                            <div class="categories-block">
+                                <a href="#" class="d-flex flex-column justify-content-center align-items-center h-100">
+                                    <i class="categories-icon bi-twitch"></i>
+                                
+                                    <small class="categories-block-title">Programação</small>
+
+                                    <div class="categories-block-number d-flex flex-column justify-content-center align-items-center">
+                                        <span class="categories-block-number-text">180</span>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-2 col-md-4 col-6">
+                            <div class="categories-block">
+                                <a href="#" class="d-flex flex-column justify-content-center align-items-center h-100">
+                                    <i class="categories-icon bi-play-circle-fill"></i>
+                                
+                                    <small class="categories-block-title">Física</small>
+
+                                    <div class="categories-block-number d-flex flex-column justify-content-center align-items-center">
+                                        <span class="categories-block-number-text">340</span>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-2 col-md-4 col-6">
+                            <div class="categories-block">
+                                <a href="#" class="d-flex flex-column justify-content-center align-items-center h-100">
+                                    <i class="categories-icon bi-globe"></i>
+                                
+                                    <small class="categories-block-title">Química</small>
+
+                                    <div class="categories-block-number d-flex flex-column justify-content-center align-items-center">
+                                        <span class="categories-block-number-text">140</span>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-2 col-md-4 col-6">
+                            <div class="categories-block">
+                                <a href="#" class="d-flex flex-column justify-content-center align-items-center h-100">
+                                    <i class="categories-icon bi-people"></i>
+                                
+                                    <small class="categories-block-title">Apoio Pedagógico</small>
+
+                                    <div class="categories-block-number d-flex flex-column justify-content-center align-items-center">
+                                        <span class="categories-block-number-text">84</span>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </section>
+
+
+            <section class="about-section">
+                <div class="container">
+                    <div class="row">
+
+                        <div class="col-lg-3 col-12">
+                            <div class="about-image-wrap custom-border-radius-start">
+                                <img src="images/horizontal-shot-happy-mixed-race-females.jpg" class="about-image custom-border-radius-start img-fluid" alt="">
+
+                                <div class="about-info">
+                                    <h4 class="text-white mb-0 me-2">Julia Ward</h4>
+
+                                    <p class="text-white mb-0">Investor</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-6 col-12">
+                            <div class="custom-text-block">
+                                <h2 class="text-white mb-2">Apresentando o SIGMA</h2>
+
+                                <p class="text-white">O SIGMA é um sistema protótipo para gestão de monitorias acadêmicas: conecta estudantes a monitores, permite publicações de vagas, gerenciamento de inscrições, acompanhamento de bolsas e agendamento de atendimentos. Este protótipo mantém imagens e estilo do template original, mas todo o conteúdo textual foi adaptado para simular o funcionamento de um portal institucional de monitorias.</p>
+
+                                <div class="custom-border-btn-wrap d-flex align-items-center mt-5">
+                                    <a href="about.html" class="custom-btn custom-border-btn btn me-4">Saiba mais</a>
+
+                                    <a href="#job-section" class="custom-link smoothscroll">Ver monitorias</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-3 col-12">
+                            <div class="instagram-block">
+                                <img src="images/horizontal-shot-happy-mixed-race-females.jpg" class="about-image custom-border-radius-end img-fluid" alt="">
+
+                                <div class="instagram-block-text">
+                                    <a href="https://instagram.com/" class="custom-btn btn">
+                                        <i class="bi-instagram"></i>
+                                        @SIGMA
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </section>
+
+
+            <section class="job-section job-featured-section section-padding" id="job-section">
+                <div class="container">
+                    <div class="row">
+
+                        <div class="col-lg-6 col-12 text-center mx-auto mb-4">
+                            <h2>Monitorias em destaque</h2>
+
+                            <p><strong>Mais de 10k vagas de monitoria</strong> Encontre monitorias por disciplina e professor.</p>
+                        </div>
+
+                        <div class="col-lg-12 col-12">
+                            <div class="job-thumb d-flex">
+                                <div class="job-image-wrap bg-white shadow-lg">
+                                    <img src="images/logos/google.png" class="job-image img-fluid" alt="">
+                                </div>
+
+                                <div class="job-body d-flex flex-wrap flex-auto align-items-center ms-4">
+                                    <div class="mb-3">
+                                        <h4 class="job-title mb-lg-0">
+                                            <a href="job-details.html" class="job-title-link">Monitoria de Algoritmos</a>
+                                        </h4>
+
+                                        <div class="d-flex flex-wrap align-items-center">
+                                            <p class="job-location mb-0">
+                                                <i class="custom-icon bi-geo-alt me-1"></i>
+                                                Campus Central
+                                            </p>
+
+                                            <p class="job-date mb-0">
+                                                <i class="custom-icon bi-clock me-1"></i>
+                                                Publicado há 2 dias
+                                            </p>
+
+                                            <p class="job-price mb-0">
+                                                <i class="custom-icon bi-cash me-1"></i>
+                                                Bolsa: R$150
+                                            </p>
+
+                                            <div class="d-flex">
+                                                <p class="mb-0">
+                                                    <a href="job-listings.html" class="badge badge-level">Graduação</a>
+                                                </p>
+
+                                                <p class="mb-0">
+                                                    <a href="job-listings.html" class="badge">Presencial</a>
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="job-section-btn-wrap">
+                                        <a href="job-details.html" class="custom-btn btn">Candidatar-se</a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="job-thumb d-flex">
+                                <div class="job-image-wrap bg-white shadow-lg">
+                                    <img src="images/logos/apple.png" class="job-image img-fluid" alt="">
+                                </div>
+
+                                <div class="job-body d-flex flex-wrap flex-auto align-items-center ms-4">
+                                    <div class="mb-3">
+                                        <h4 class="job-title mb-lg-0">
+                                            <a href="job-details.html" class="job-title-link">Monitoria de Cálculo II</a>
+                                        </h4>
+
+                                        <div class="d-flex flex-wrap align-items-center">
+                                            <p class="job-location mb-0">
+                                                <i class="custom-icon bi-geo-alt me-1"></i>
+                                                Campus Norte
+                                            </p>
+
+                                            <p class="job-date mb-0">
+                                                <i class="custom-icon bi-clock me-1"></i>
+                                                Publicado há 3 dias
+                                            </p>
+
+                                            <p class="job-price mb-0">
+                                                <i class="custom-icon bi-cash me-1"></i>
+                                                Bolsa: R$220
+                                            </p>
+
+                                            <div class="d-flex">
+                                                <p class="mb-0">
+                                                    <a href="job-listings.html" class="badge badge-level">Graduação</a>
+                                                </p>
+
+                                                <p class="mb-0">
+                                                    <a href="job-listings.html" class="badge">Presencial</a>
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="job-section-btn-wrap">
+                                        <a href="job-details.html" class="custom-btn btn">Candidatar-se</a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="job-thumb d-flex">
+                                <div class="job-image-wrap bg-white shadow-lg">
+                                    <img src="images/logos/meta.png" class="job-image img-fluid" alt="">
+                                </div>
+
+                                <div class="job-body d-flex flex-wrap flex-auto align-items-center ms-4">
+                                    <div class="mb-3">
+                                        <h4 class="job-title mb-lg-0">
+                                            <a href="job-details.html" class="job-title-link">Monitoria de Física Teórica</a>
+                                        </h4>
+
+                                        <div class="d-flex flex-wrap align-items-center">
+                                            <p class="job-location mb-0">
+                                                <i class="custom-icon bi-geo-alt me-1"></i>
+                                                Campus Sul
+                                            </p>
+
+                                            <p class="job-date mb-0">
+                                                <i class="custom-icon bi-clock me-1"></i>
+                                                Publicado há 1 dia
+                                            </p>
+
+                                            <p class="job-price mb-0">
+                                                <i class="custom-icon bi-cash me-1"></i>
+                                                Bolsa: R$120
+                                            </p>
+
+                                            <div class="d-flex">
+                                                <p class="mb-0">
+                                                    <a href="job-listings.html" class="badge badge-level">Graduação</a>
+                                                </p>
+
+                                                <p class="mb-0">
+                                                    <a href="job-listings.html" class="badge">Presencial</a>
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="job-section-btn-wrap">
+                                        <a href="job-details.html" class="custom-btn btn">Candidatar-se</a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="job-thumb d-flex">
+                                <div class="job-image-wrap bg-white shadow-lg">
+                                    <img src="images/logos/slack.png" class="job-image img-fluid" alt="">
+                                </div>
+
+                                <div class="job-body d-flex flex-wrap flex-auto align-items-center ms-4">
+                                    <div class="mb-3">
+                                        <h4 class="job-title mb-lg-0">
+                                            <a href="job-details.html" class="job-title-link">Monitoria de Química</a>
+                                        </h4>
+
+                                        <div class="d-flex flex-wrap align-items-center">
+                                            <p class="job-location mb-0">
+                                                <i class="custom-icon bi-geo-alt me-1"></i>
+                                                Campus Leste
+                                            </p>
+
+                                            <p class="job-date mb-0">
+                                                <i class="custom-icon bi-clock me-1"></i>
+                                                Publicado há menos de 1 hora
+                                            </p>
+
+                                            <p class="job-price mb-0">
+                                                <i class="custom-icon bi-cash me-1"></i>
+                                                Bolsa: R$100
+                                            </p>
+
+                                            <div class="d-flex">
+                                                <p class="mb-0">
+                                                    <a href="job-listings.html" class="badge badge-level">Graduação</a>
+                                                </p>
+
+                                                <p class="mb-0">
+                                                    <a href="job-listings.html" class="badge">Presencial</a>
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="job-section-btn-wrap">
+                                        <a href="job-details.html" class="custom-btn btn">Candidatar-se</a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="job-thumb d-flex">
+                                <div class="job-image-wrap bg-white shadow-lg">
+                                    <img src="images/logos/creative-market.png" class="job-image img-fluid" alt="">
+                                </div>
+
+                                <div class="job-body d-flex flex-wrap flex-auto align-items-center ms-4">
+                                    <div class="mb-3">
+                                        <h4 class="job-title mb-lg-0">
+                                            <a href="job-details.html" class="job-title-link">Monitoria de Programação</a>
+                                        </h4>
+
+                                        <div class="d-flex flex-wrap align-items-center">
+                                            <p class="job-location mb-0">
+                                                <i class="custom-icon bi-geo-alt me-1"></i>
+                                                Campus Central
+                                            </p>
+
+                                            <p class="job-date mb-0">
+                                                <i class="custom-icon bi-clock me-1"></i>
+                                                Publicado há 12 horas
+                                            </p>
+
+                                            <p class="job-price mb-0">
+                                                <i class="custom-icon bi-cash me-1"></i>
+                                                Bolsa: R$180
+                                            </p>
+
+                                            <div class="d-flex">
+                                                <p class="mb-0">
+                                                    <a href="job-listings.html" class="badge badge-level">Graduação</a>
+                                                </p>
+
+                                                <p class="mb-0">
+                                                    <a href="job-listings.html" class="badge">Híbrido</a>
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="job-section-btn-wrap">
+                                        <a href="job-details.html" class="custom-btn btn">Candidatar-se</a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <nav aria-label="Page navigation example">
+                                <ul class="pagination justify-content-center mt-5">
+                                    <li class="page-item">
+                                        <a class="page-link" href="#" aria-label="Previous">
+                                            <span aria-hidden="true">Anterior</span>
+                                        </a>
+                                    </li>
+
+                                    <li class="page-item active" aria-current="page">
+                                        <a class="page-link" href="#">1</a>
+                                    </li>
+                                    
+                                    <li class="page-item">
+                                        <a class="page-link" href="#">2</a>
+                                    </li>
+                                    
+                                    <li class="page-item">
+                                        <a class="page-link" href="#">3</a>
+                                    </li>
+
+                                    <li class="page-item">
+                                        <a class="page-link" href="#">4</a>
+                                    </li>
+
+                                    <li class="page-item">
+                                        <a class="page-link" href="#">5</a>
+                                    </li>
+                                    
+                                    <li class="page-item">
+                                        <a class="page-link" href="#" aria-label="Next">
+                                            <span aria-hidden="true">Próximo</span>
+                                        </a>
+                                    </li>
+                                </ul>
+                            </nav>
+                        </div>
+
+                    </div>
+                </div>
+            </section>
+
+
+            <section>
+                <div class="container">
+                    <div class="row">
+
+                        <div class="col-lg-6 col-12">
+                            <div class="custom-text-block custom-border-radius-start">
+                                <h2 class="text-white mb-3">SIGMA ajuda você a encontrar monitorias com mais facilidade</h2>
+
+                                <p class="text-white">O SIGMA conecta alunos e monitores, gerencia publicações de vagas, inscrições, agendamento de atendimentos e acompanhamento de bolsas e desempenho acadêmico — tudo em um único protótipo funcional.</p>
+
+                                <div class="d-flex mt-4">
+                                    <div class="counter-thumb"> 
+                                        <div class="d-flex">
+                                            <span class="counter-number" data-from="1" data-to="12" data-speed="1000"></span>
+                                            <span class="counter-number-text">M</span>
+                                        </div>
+
+                                        <span class="counter-text">Usuários ativos diários</span>
+                                    </div> 
+
+                                    <div class="counter-thumb">    
+                                        <div class="d-flex">
+                                            <span class="counter-number" data-from="1" data-to="450" data-speed="1000"></span>
+                                            <span class="counter-number-text">k</span>
+                                        </div>
+
+                                        <span class="counter-text">Monitorias disponíveis</span>
+                                    </div> 
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-6 col-12">
+                            <div class="video-thumb">
+                                <img src="images/people-working-as-team-company.jpg" class="about-image custom-border-radius-end img-fluid" alt="">
+
+                                <div class="video-info">
+                                    <a href="https://www.youtube.com/tooplate" class="youtube-icon bi-youtube"></a>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </section>
+
+
+            <section class="job-section recent-jobs-section section-padding">
+                <div class="container">
+                    <div class="row align-items-center">
+
+                        <div class="col-lg-6 col-12 mb-4">
+                            <h2>Monitorias recentes</h2>
+
+                            <p><strong>Mais de 10k monitorias disponíveis</strong> Encontre vagas de monitoria por disciplina e docente.</p>
+                        </div>
+
+                        <div class="clearfix"></div>
+
+                        <div class="col-lg-4 col-md-6 col-12">
+                            <div class="job-thumb job-thumb-box">
+                                <div class="job-image-box-wrap">
+                                    <a href="job-details.html">
+                                        <img src="images/jobs/it-professional-works-startup-project.jpg" class="job-image img-fluid" alt="">
+                                    </a>
+
+                                    <div class="job-image-box-wrap-info d-flex align-items-center">
+                                        <p class="mb-0">
+                                            <a href="job-listings.html" class="badge badge-level">Internship</a>
+                                        </p>
+
+                                        <p class="mb-0">
+                                            <a href="job-listings.html" class="badge">Freelance</a>
+                                        </p>
+                                    </div>
+                                </div>
+
+                                <div class="job-body">
+                                    <h4 class="job-title">
+                                            <a href="job-details.html" class="job-title-link">Monitoria de Algoritmos</a>
+                                        </h4>
+
+                                        <div class="d-flex align-items-center">
+                                            <div class="job-image-wrap d-flex align-items-center bg-white shadow-lg mt-2 mb-4">
+                                                <img src="images/logos/salesforce.png" class="job-image me-3 img-fluid" alt="">
+
+                                                <p class="mb-0">Dept. Ciência da Computação</p>
+                                            </div>
+
+                                            <a href="#" class="bi-bookmark ms-auto me-2">
+                                            </a>
+
+                                            <a href="#" class="bi-heart">
+                                            </a>
+                                        </div>
+
+                                        <div class="d-flex align-items-center">
+                                            <p class="job-location">
+                                                <i class="custom-icon bi-geo-alt me-1"></i>
+                                                Campus Central
+                                            </p>
+
+                                            <p class="job-date">
+                                                <i class="custom-icon bi-clock me-1"></i>
+                                                Publicado há 2 dias
+                                            </p>
+                                        </div>
+
+                                        <div class="d-flex align-items-center border-top pt-3">
+                                            <p class="job-price mb-0">
+                                                <i class="custom-icon bi-cash me-1"></i>
+                                                Bolsa: R$150
+                                            </p>
+
+                                            <a href="job-details.html" class="custom-btn btn ms-auto">Candidatar-se</a>
+                                        </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-4 col-md-6 col-12">
+                            <div class="job-thumb job-thumb-box">
+                                <div class="job-image-box-wrap">
+                                    <a href="job-details.html">
+                                        <img src="images/jobs/marketing-assistant.jpg" class="job-image img-fluid" alt="marketing assistant">
+                                    </a>
+
+                                    <div class="job-image-box-wrap-info d-flex align-items-center">
+                                        <p class="mb-0">
+                                            <a href="job-listings.html" class="badge badge-level">Senior</a>
+                                        </p>
+
+                                        <p class="mb-0">
+                                            <a href="job-listings.html" class="badge">Part Time</a>
+                                        </p>
+                                    </div>
+                                </div>
+
+                                <div class="job-body">
+                                    <h4 class="job-title">
+                                        <a href="job-details.html" class="job-title-link">Monitoria de Álgebra Linear</a>
+                                    </h4>
+
+                                    <div class="d-flex align-items-center">
+                                            <div class="job-image-wrap d-flex align-items-center bg-white shadow-lg mt-2 mb-4">
+                                            <img src="images/logos/spotify.png" class="job-image me-3 img-fluid" alt="">
+
+                                            <p class="mb-0">Dept. Matemática</p>
+                                        </div>
+
+                                        <a href="#" class="bi-bookmark ms-auto me-2">
+                                        </a>
+
+                                        <a href="#" class="bi-heart">
+                                        </a>
+                                    </div>
+
+                                    <div class="d-flex align-items-center">
+
+                                        <p class="job-location">
+                                            <i class="custom-icon bi-geo-alt me-1"></i>
+                                            Campus Norte
+                                        </p>
+
+                                        <p class="job-date">
+                                            <i class="custom-icon bi-clock me-1"></i>
+                                            Publicado há 4 dias
+                                        </p>
+                                    </div>
+
+                                    <div class="d-flex align-items-center border-top pt-3">
+                                        <p class="job-price mb-0">
+                                            <i class="custom-icon bi-cash me-1"></i>
+                                            Bolsa: R$200
+                                        </p>
+
+                                        <a href="job-details.html" class="custom-btn btn ms-auto">Candidatar-se</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-4 col-md-6 col-12">
+                            <div class="job-thumb job-thumb-box">
+                                <div class="job-image-box-wrap">
+                                    <a href="job-details.html">
+                                        <img src="images/jobs/coding-man.jpg" class="job-image img-fluid" alt="">
+                                    </a>
+
+                                    <div class="job-image-box-wrap-info d-flex align-items-center">
+                                        <p class="mb-0">
+                                            <a href="job-listings.html" class="badge badge-level">Junior</a>
+                                        </p>
+
+                                        <p class="mb-0">
+                                            <a href="job-listings.html" class="badge">Contract</a>
+                                        </p>
+                                    </div>
+                                </div>
+
+                                <div class="job-body">
+                                    <h4 class="job-title">
+                                        <a href="job-details.html" class="job-title-link">Monitoria de Estruturas de Dados</a>
+                                    </h4>
+                                        
+                                    <div class="d-flex align-items-center">
+                                            <div class="job-image-wrap d-flex align-items-center bg-white shadow-lg mt-2 mb-4">
+                                            <img src="images/logos/twitter.png" class="job-image me-3 img-fluid" alt="">
+
+                                            <p class="mb-0">Dept. Ciência da Computação</p>
+                                        </div>
+
+                                        <a href="#" class="bi-bookmark ms-auto me-2">
+                                        </a>
+
+                                        <a href="#" class="bi-heart">
+                                        </a>
+                                    </div>
+
+                                    <div class="d-flex align-items-center">
+                                        <p class="job-location">
+                                            <i class="custom-icon bi-geo-alt me-1"></i>
+                                            Campus Central
+                                        </p>
+
+                                        <p class="job-date">
+                                            <i class="custom-icon bi-clock me-1"></i>
+                                            Publicado há 1 dia
+                                        </p>
+
+                                    <div class="d-flex align-items-center border-top pt-3">
+                                        <p class="job-price mb-0">
+                                            <i class="custom-icon bi-cash me-1"></i>
+                                            Bolsa: R$180
+                                        </p>
+
+                                        <a href="job-details.html" class="custom-btn btn ms-auto">Inscrever-se</a>
+                                    </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-4 col-md-6 col-12">
+                            <div class="job-thumb job-thumb-box">
+                                <div class="job-image-box-wrap">
+                                    <a href="job-details.html">
+                                        <img src="images/jobs/pretty-blogger-posing-cozy-apartment.jpg" class="job-image img-fluid" alt="">
+                                    </a>
+
+                                    <div class="job-image-box-wrap-info d-flex align-items-center">
+                                        <p class="mb-0">
+                                            <a href="job-listings.html" class="badge badge-level">Junior</a>
+                                        </p>
+
+                                        <p class="mb-0">
+                                            <a href="job-listings.html" class="badge">Contract</a>
+                                        </p>
+                                    </div>
+                                </div>
+
+                                <div class="job-body">
+                                    <h4 class="job-title">
+                                        <a href="job-details.html" class="job-title-link">Monitoria de Física Experimental</a>
+                                    </h4>
+
+                                    <div class="d-flex align-items-center">
+                                        <div class="job-image-wrap d-flex align-items-center bg-white shadow-lg mt-2 mb-4">
+                                            <img src="images/logos/yelp.png" class="job-image me-3 img-fluid" alt="">
+
+                                            <p class="mb-0">Dept. Física</p>
+                                        </div>
+
+                                        <a href="#" class="bi-bookmark ms-auto me-2">
+                                        </a>
+
+                                        <a href="#" class="bi-heart">
+                                        </a>
+                                    </div>
+
+                                    <div class="d-flex align-items-center">
+                                        <p class="job-location">
+                                            <i class="custom-icon bi-geo-alt me-1"></i>
+                                            Campus Sul
+                                        </p>
+
+                                        <p class="job-date">
+                                            <i class="custom-icon bi-clock me-1"></i>
+                                            Publicado há 8 horas
+                                        </p>
+                                    </div>
+
+                                    <div class="d-flex align-items-center border-top pt-3">
+                                        <p class="job-price mb-0">
+                                            <i class="custom-icon bi-cash me-1"></i>
+                                            Bolsa: R$120
+                                        </p>
+
+                                        <a href="job-details.html" class="custom-btn btn ms-auto">Inscrever-se</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-4 col-md-6 col-12">
+                            <div class="job-thumb job-thumb-box">
+                                <div class="job-image-box-wrap">
+                                    <a href="job-details.html">
+                                        <img src="images/jobs/paper-analysis.jpg" class="job-image img-fluid" alt="">
+                                    </a>
+
+                                    <div class="job-image-box-wrap-info d-flex align-items-center">
+                                        <p class="mb-0">
+                                            <a href="job-listings.html" class="badge badge-level">Junior</a>
+                                        </p>
+
+                                        <p class="mb-0">
+                                            <a href="job-listings.html" class="badge">Contract</a>
+                                        </p>
+                                    </div>
+                                </div>
+
+                                <div class="job-body">
+                                    <h4 class="job-title">
+                                        <a href="job-details.html" class="job-title-link">Monitoria de Química Orgânica</a>
+                                    </h4>
+                                        
+                                    <div class="d-flex align-items-center">
+                                        <div class="job-image-wrap d-flex align-items-center bg-white shadow-lg mt-2 mb-4">
+                                            <img src="images/logos/paypal.png" class="job-image me-3 img-fluid" alt="">
+
+                                            <p class="mb-0">Dept. Química</p>
+                                        </div>
+
+                                        <a href="#" class="bi-bookmark ms-auto me-2">
+                                        </a>
+
+                                        <a href="#" class="bi-heart">
+                                        </a>
+                                    </div>
+
+                                    <div class="d-flex align-items-center">
+                                        <p class="job-location">
+                                            <i class="custom-icon bi-geo-alt me-1"></i>
+                                            Campus Leste
+                                        </p>
+
+                                        <p class="job-date">
+                                            <i class="custom-icon bi-clock me-1"></i>
+                                            Publicado há 2 dias
+                                        </p>
+                                    </div>
+
+                                    <div class="d-flex align-items-center border-top pt-3">
+                                        <p class="job-price mb-0">
+                                            <i class="custom-icon bi-cash me-1"></i>
+                                            Bolsa: R$100
+                                        </p>
+
+                                        <a href="job-details.html" class="custom-btn btn ms-auto">Inscrever-se</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-4 col-md-6 col-12">
+                            <div class="job-thumb job-thumb-box">
+                                <div class="job-image-box-wrap">
+                                    <a href="job-details.html">
+                                        <img src="images/jobs/statistics.jpg" class="job-image img-fluid" alt="Monitoria de Estatística">
+                                    </a>
+
+                                    <div class="job-image-box-wrap-info d-flex align-items-center">
+                                        <p class="mb-0">
+                                            <a href="job-listings.html" class="badge badge-level">Graduação</a>
+                                        </p>
+
+                                        <p class="mb-0">
+                                            <a href="job-listings.html" class="badge">Presencial</a>
+                                        </p>
+                                    </div>
+                                </div>
+
+                                <div class="job-body">
+                                    <h4 class="job-title">
+                                        <a href="job-details.html" class="job-title-link">Monitoria de Estatística</a>
+                                    </h4>
+                                        
+                                    <div class="d-flex align-items-center">
+                                        <div class="job-image-wrap d-flex align-items-center bg-white shadow-lg mt-2 mb-4">
+                                            <img src="images/logos/envato.png" class="job-image me-3 img-fluid" alt="Dept. Estatística">
+
+                                            <p class="mb-0">Dept. Estatística</p>
+                                        </div>
+
+                                        <a href="#" class="bi-bookmark ms-auto me-2">
+                                        </a>
+
+                                        <a href="#" class="bi-heart">
+                                        </a>
+                                    </div>
+
+                                    <div class="d-flex align-items-center">
+                                        <p class="job-location">
+                                            <i class="custom-icon bi-geo-alt me-1"></i>
+                                            Campus Oeste
+                                        </p>
+
+                                        <p class="job-date">
+                                            <i class="custom-icon bi-clock me-1"></i>
+                                            Publicado há 2 dias
+                                        </p>
+                                    </div>
+
+                                    <div class="d-flex align-items-center border-top pt-3">
+                                        <p class="job-price mb-0">
+                                            <i class="custom-icon bi-cash me-1"></i>
+                                            Bolsa: R$160
+                                        </p>
+
+                                        <a href="job-details.html" class="custom-btn btn ms-auto">Inscrever-se</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-4 col-12 recent-jobs-bottom d-flex ms-auto my-4">
+                            <a href="job-listings.html" class="custom-btn btn ms-lg-auto">Ver lista de monitorias</a>
+                        </div>
+
+                    </div>
+                </div>
+            </section>
+
+
+            <section class="reviews-section section-padding">
+                <div class="container">
+                    <div class="row">
+
+                        <div class="col-lg-12 col-12">
+                            <h2 class="text-center mb-5">Depoimentos</h2>
+
+                            <div class="owl-carousel owl-theme reviews-carousel">
+                                <div class="reviews-thumb">
+                                
+                                    <div class="reviews-info d-flex align-items-center">
+                                        <img src="images/avatar/portrait-charming-middle-aged-attractive-woman-with-blonde-hair.jpg" class="avatar-image img-fluid" alt="">
+
+                                        <div class="d-flex align-items-center justify-content-between flex-wrap w-100 ms-3">
+                                            <p class="mb-0">
+                                                    <strong>Maria A.</strong>
+                                                    <small>Estudante de CC</small>
+                                                </p>
+
+                                            <div class="reviews-icons">
+                                                <i class="bi-star-fill"></i>
+                                                <i class="bi-star-fill"></i>
+                                                <i class="bi-star-fill"></i>
+                                                <i class="bi-star-fill"></i>
+                                                <i class="bi-star-fill"></i>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="reviews-body">
+                                        <img src="images/left-quote.png" class="quote-icon img-fluid" alt="">
+
+                                        <h4 class="reviews-title">"Encontrei uma monitoria excelente para Algoritmos — o atendimento foi claro e eficiente."</h4>
+                                    </div>
+                                </div>
+
+                                <div class="reviews-thumb">
+                                    <div class="reviews-info d-flex align-items-center">
+                                        <img src="images/avatar/medium-shot-smiley-senior-man.jpg" class="avatar-image img-fluid" alt="">
+
+                                        <div class="d-flex align-items-center justify-content-between flex-wrap w-100 ms-3">
+                                            <p class="mb-0">
+                                                    <strong>Pedro M.</strong>
+                                                    <small>Monitor</small>
+                                                </p>
+
+                                            <div class="reviews-icons">
+                                                <i class="bi-star-fill"></i>
+                                                <i class="bi-star-fill"></i>
+                                                <i class="bi-star-fill"></i>
+                                                <i class="bi-star"></i>
+                                                <i class="bi-star"></i>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="reviews-body">
+                                        <img src="images/left-quote.png" class="quote-icon img-fluid" alt="">
+
+                                        <h4 class="reviews-title">"Sistema útil para organizar inscrições e acompanhar bolsas — muito prático para monitores."</h4>
+                                    </div>
+                                </div>
+
+                                <div class="reviews-thumb">
+
+                                    <div class="reviews-info d-flex align-items-center">
+                                        <img src="images/avatar/portrait-beautiful-young-woman.jpg" class="avatar-image img-fluid" alt="">
+
+                                        <div class="d-flex align-items-center justify-content-between flex-wrap w-100 ms-3">
+                                            <p class="mb-0">
+                                                <strong>Haley</strong>
+                                                <small>Sales & Marketing</small>
+                                            </p>
+
+                                            <div class="reviews-icons">
+                                                <i class="bi-star-fill"></i>
+                                                <i class="bi-star-fill"></i>
+                                                <i class="bi-star-fill"></i>
+                                                <i class="bi-star-fill"></i>
+                                                <i class="bi-star-fill"></i>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="reviews-body">
+                                        <img src="images/left-quote.png" class="quote-icon img-fluid" alt="">
+
+                                        <h4 class="reviews-title">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt.</h4>
+                                    </div>
+                                </div>
+
+                                <div class="reviews-thumb">
+                                    <div class="reviews-info d-flex align-items-center">
+                                        <img src="images/avatar/blond-man-happy-expression.jpg" class="avatar-image img-fluid" alt="">
+
+                                        <div class="d-flex align-items-center justify-content-between flex-wrap w-100 ms-3">
+                                            <p class="mb-0">
+                                                <strong>Jackson</strong>
+                                                <small>Dev Ops</small>
+                                            </p>
+
+                                            <div class="reviews-icons">
+                                                <i class="bi-star-fill"></i>
+                                                <i class="bi-star-fill"></i>
+                                                <i class="bi-star-fill"></i>
+                                                <i class="bi-star"></i>
+                                                <i class="bi-star"></i>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="reviews-body">
+                                        <img src="images/left-quote.png" class="quote-icon img-fluid" alt="">
+
+                                        <h4 class="reviews-title">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt.</h4>
+                                    </div>
+                                </div>
+
+                                <div class="reviews-thumb">
+                                    <div class="reviews-info d-flex align-items-center">
+                                        <img src="images/avatar/university-study-abroad-lifestyle-concept.jpg" class="avatar-image img-fluid" alt="">
+
+                                        <div class="d-flex align-items-center justify-content-between flex-wrap w-100 ms-3">
+                                            <p class="mb-0">
+                                                <strong>Kevin</strong>
+                                                <small>Internship</small>
+                                            </p>
+
+                                            <div class="reviews-icons">
+                                                <i class="bi-star-fill"></i>
+                                                <i class="bi-star-fill"></i>
+                                                <i class="bi-star-fill"></i>
+                                                <i class="bi-star-fill"></i>
+                                                <i class="bi-star-fill"></i>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="reviews-body">
+                                        <img src="images/left-quote.png" class="quote-icon img-fluid" alt="">
+
+                                        <h4 class="reviews-title">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt.</h4>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </section>
+
+
+            <section class="cta-section">
+                <div class="section-overlay"></div>
+
+                <div class="container">
+                    <div class="row">
+
+                        <div class="col-lg-6 col-10">
+                            <h2 class="text-white mb-2">Mais de 10k monitorias disponíveis</h2>
+
+                            <p class="text-white">Publique sua monitoria gratuitamente e conecte-se com estudantes interessados. Gerencie inscrições, bolsas e horários de atendimento de forma simples.</p>
+                        </div>
+
+                        <div class="col-lg-4 col-12 ms-auto">
+                            <div class="custom-border-btn-wrap d-flex align-items-center mt-lg-4 mt-2">
+                                <a href="#" class="custom-btn custom-border-btn btn me-4">Criar conta</a>
+
+                                <a href="#" class="custom-link">Publicar monitoria</a>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <div class="container">
+                <div class="row">
+
+                        <div class="col-lg-4 col-md-6 col-12 mb-3">
+                        <div class="d-flex align-items-center mb-4">
+                            <img src="images/logo.png" class="img-fluid logo-image">
+
+                            <div class="d-flex flex-column">
+                                <strong class="logo-text">SIGMA</strong>
+                                <small class="logo-slogan">Portal de Monitorias Acadêmicas</small>
+                            </div>
+                        </div>  
+
+                        <p class="mb-2">
+                            <i class="custom-icon bi-globe me-1"></i>
+
+                            <a href="#" class="site-footer-link">
+                                www.sigma.edu.br
+                            </a>
+                        </p>
+
+                        <p class="mb-2">
+                            <i class="custom-icon bi-telephone me-1"></i>
+
+                            <a href="tel: +55-21-1234-5678" class="site-footer-link">
+                                +55 (21) 1234-5678
+                            </a>
+                        </p>
+
+                        <p>
+                            <i class="custom-icon bi-envelope me-1"></i>
+
+                            <a href="mailto:info@sigma.edu.br" class="site-footer-link">
+                                info@sigma.edu.br
+                            </a>
+                        </p>
+
+                    </div>
+
+                    <div class="col-lg-2 col-md-3 col-6 ms-lg-auto">
+                        <h6 class="site-footer-title">Instituição</h6>
+
+                        <ul class="footer-menu">
+                            <li class="footer-menu-item"><a href="#" class="footer-menu-link">Sobre</a></li>
+
+                            <li class="footer-menu-item"><a href="#" class="footer-menu-link">Blog</a></li>
+
+                            <li class="footer-menu-item"><a href="#" class="footer-menu-link">Monitorias</a></li>
+
+                            <li class="footer-menu-item"><a href="#" class="footer-menu-link">Contato</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="col-lg-2 col-md-3 col-6">
+                        <h6 class="site-footer-title">Recursos</h6>
+
+                        <ul class="footer-menu">
+                            <li class="footer-menu-item"><a href="#" class="footer-menu-link">Documentação</a></li>
+
+                            <li class="footer-menu-item"><a href="#" class="footer-menu-link">Como funciona</a></li>
+
+                            <li class="footer-menu-item"><a href="#" class="footer-menu-link">Ferramenta de Bolsas</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="col-lg-4 col-md-8 col-12 mt-3 mt-lg-0">
+                        <h6 class="site-footer-title">Newsletter</h6>
+
+                        <form class="custom-form newsletter-form" action="#" method="post" role="form">
+                            <h6 class="site-footer-title">Receba novidades sobre monitorias</h6>
+
+                            <div class="input-group">
+                                <span class="input-group-text" id="basic-addon1"><i class="bi-person"></i></span>
+
+                                <input type="text" name="newsletter-name" id="newsletter-name" class="form-control" placeholder="seuemail@provedor.com" required>
+
+                                <button type="submit" class="form-control">
+                                    <i class="bi-send"></i>
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="site-footer-bottom">
+                <div class="container">
+                    <div class="row">
+
+                        <div class="col-lg-4 col-12 d-flex align-items-center">
+                            <p class="copyright-text">© SIGMA Monitorias 2025</p>
+
+                            <ul class="footer-menu d-flex">
+                                <li class="footer-menu-item"><a href="#" class="footer-menu-link">Política de Privacidade</a></li>
+
+                                <li class="footer-menu-item"><a href="#" class="footer-menu-link">Termos de Uso</a></li>
+                            </ul>
+                        </div>
+
+                        <div class="col-lg-5 col-12 mt-2 mt-lg-0">
+                            <ul class="social-icon">
+                                <li class="social-icon-item">
+                                    <a href="#" class="social-icon-link bi-twitter"></a>
+                                </li>
+
+                                <li class="social-icon-item">
+                                    <a href="#" class="social-icon-link bi-facebook"></a>
+                                </li>
+
+                                <li class="social-icon-item">
+                                    <a href="#" class="social-icon-link bi-linkedin"></a>
+                                </li>
+
+                                <li class="social-icon-item">
+                                    <a href="#" class="social-icon-link bi-instagram"></a>
+                                </li>
+
+                                <li class="social-icon-item">
+                                    <a href="#" class="social-icon-link bi-youtube"></a>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="col-lg-3 col-12 mt-2 d-flex align-items-center mt-lg-0">
+                            <p>Design: <a class="sponsored-link" rel="sponsored" href="https://www.tooplate.com" target="_blank">Tooplate</a></p>
+                        </div>
+
+                        <a class="back-top-icon bi-arrow-up smoothscroll d-flex justify-content-center align-items-center" href="#top"></a>
+
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+        <!-- JAVASCRIPT FILES -->
+        <script src="js/jquery.min.js"></script>
+        <script src="js/bootstrap.min.js"></script>
+        <script src="js/owl.carousel.min.js"></script>
+        <script src="js/counter.js"></script>
+        <script src="js/custom.js"></script>
+
+    </body>
+</html>
